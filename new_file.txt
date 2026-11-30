@@ -1,9 +1,9 @@
 #include <stdio.h>
 int main() {
-    // Print a greeting message
-    printf("Hello, World!\n");
+    // we change this a greeting message
+    printf("Hello, world!\n");
     // Declare two integer variables
-    int num1, num2, sum;
+    int num1, num2, sum
     // Ask the user to input two numbers
     printf("Enter first number: ");
     scanf("%d", &num1);
